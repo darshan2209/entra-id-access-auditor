@@ -1,0 +1,7 @@
+# Core offline mode uses only the Python standard library (Python 3.10+).
+# Nothing is required here.
+#
+# For the test suite only:
+#   pytest
+#
+# For optional live-tenant mode, see requirements-live.txt.

@@ -1,0 +1,4 @@
+# Optional, live-tenant mode only (entra_auditor/graph_client.py).
+# Not needed for the offline demo or the tests.
+msal>=1.28
+requests>=2.32
