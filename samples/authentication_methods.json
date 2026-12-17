@@ -1,0 +1,264 @@
+{
+  "value": [
+    {
+      "id": "user-001",
+      "userPrincipalName": "aisha.rahman@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-002",
+      "userPrincipalName": "ben.osei@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-003",
+      "userPrincipalName": "clara.novak@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-004",
+      "userPrincipalName": "david.lindqvist@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-005",
+      "userPrincipalName": "elena.petrova@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-006",
+      "userPrincipalName": "felix.wagner@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-007",
+      "userPrincipalName": "grace.mbeki@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-008",
+      "userPrincipalName": "henrik.sorensen@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-009",
+      "userPrincipalName": "ines.duarte@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-010",
+      "userPrincipalName": "jonas.weber@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-011",
+      "userPrincipalName": "priya.nair.admin@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": true
+    },
+    {
+      "id": "user-012",
+      "userPrincipalName": "tom.becker@partner.example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-013",
+      "userPrincipalName": "marco.rossi@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-014",
+      "userPrincipalName": "sofia.almeida@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-015",
+      "userPrincipalName": "karl.braun@example.invalid",
+      "isMfaRegistered": false,
+      "isMfaCapable": false,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [],
+      "isAdmin": false
+    },
+    {
+      "id": "user-016",
+      "userPrincipalName": "lena.fischer@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-017",
+      "userPrincipalName": "omar.haddad@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-018",
+      "userPrincipalName": "vera.kozlova@vendor.example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": true
+    },
+    {
+      "id": "user-019",
+      "userPrincipalName": "nils.berg.admin@example.invalid",
+      "isMfaRegistered": false,
+      "isMfaCapable": false,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [],
+      "isAdmin": true
+    },
+    {
+      "id": "user-020",
+      "userPrincipalName": "petra.lang.admin@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": true
+    },
+    {
+      "id": "user-021",
+      "userPrincipalName": "heidi.braun@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-022",
+      "userPrincipalName": "uwe.schmitt@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": true
+    },
+    {
+      "id": "user-023",
+      "userPrincipalName": "anna.kruger@example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    },
+    {
+      "id": "user-024",
+      "userPrincipalName": "rita.mendes@partner.example.invalid",
+      "isMfaRegistered": true,
+      "isMfaCapable": true,
+      "isPasswordlessCapable": false,
+      "methodsRegistered": [
+        "microsoftAuthenticator"
+      ],
+      "isAdmin": false
+    }
+  ]
+}

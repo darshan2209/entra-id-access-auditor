@@ -1,0 +1,319 @@
+{
+  "value": [
+    {
+      "id": "group-001",
+      "displayName": "All Staff",
+      "members": [
+        {
+          "id": "user-001"
+        },
+        {
+          "id": "user-002"
+        },
+        {
+          "id": "user-003"
+        },
+        {
+          "id": "user-004"
+        },
+        {
+          "id": "user-005"
+        },
+        {
+          "id": "user-006"
+        },
+        {
+          "id": "user-007"
+        },
+        {
+          "id": "user-008"
+        },
+        {
+          "id": "user-009"
+        },
+        {
+          "id": "user-010"
+        },
+        {
+          "id": "user-011"
+        },
+        {
+          "id": "user-012"
+        },
+        {
+          "id": "user-013"
+        },
+        {
+          "id": "user-014"
+        },
+        {
+          "id": "user-015"
+        },
+        {
+          "id": "user-016"
+        },
+        {
+          "id": "user-017"
+        },
+        {
+          "id": "user-018"
+        },
+        {
+          "id": "user-019"
+        },
+        {
+          "id": "user-020"
+        },
+        {
+          "id": "user-021"
+        },
+        {
+          "id": "user-022"
+        },
+        {
+          "id": "user-023"
+        },
+        {
+          "id": "user-024"
+        },
+        {
+          "id": "user-025"
+        }
+      ]
+    },
+    {
+      "id": "group-002",
+      "displayName": "IT Department",
+      "members": [
+        {
+          "id": "user-001"
+        },
+        {
+          "id": "user-002"
+        },
+        {
+          "id": "user-011"
+        },
+        {
+          "id": "user-019"
+        },
+        {
+          "id": "user-025"
+        }
+      ]
+    },
+    {
+      "id": "group-003",
+      "displayName": "Security Team",
+      "members": [
+        {
+          "id": "user-003"
+        },
+        {
+          "id": "user-011"
+        },
+        {
+          "id": "user-020"
+        }
+      ]
+    },
+    {
+      "id": "group-101",
+      "displayName": "Project Group 01",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-102",
+      "displayName": "Project Group 02",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-103",
+      "displayName": "Project Group 03",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-104",
+      "displayName": "Project Group 04",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-105",
+      "displayName": "Project Group 05",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-106",
+      "displayName": "Project Group 06",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-107",
+      "displayName": "Project Group 07",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-108",
+      "displayName": "Project Group 08",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-109",
+      "displayName": "Project Group 09",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-110",
+      "displayName": "Project Group 10",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-111",
+      "displayName": "Project Group 11",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-112",
+      "displayName": "Project Group 12",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-113",
+      "displayName": "Project Group 13",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-114",
+      "displayName": "Project Group 14",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-115",
+      "displayName": "Project Group 15",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-116",
+      "displayName": "Project Group 16",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-117",
+      "displayName": "Project Group 17",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-118",
+      "displayName": "Project Group 18",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-119",
+      "displayName": "Project Group 19",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-120",
+      "displayName": "Project Group 20",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-121",
+      "displayName": "Project Group 21",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    },
+    {
+      "id": "group-122",
+      "displayName": "Project Group 22",
+      "members": [
+        {
+          "id": "user-021"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "id": "app-assign-001",
+      "principalId": "user-001",
+      "resourceId": "app-graph-explorer",
+      "appRoleId": "approle-reader"
+    },
+    {
+      "id": "app-assign-002",
+      "principalId": "user-022",
+      "resourceId": "app-legacy-portal",
+      "appRoleId": "approle-admin"
+    }
+  ]
+}

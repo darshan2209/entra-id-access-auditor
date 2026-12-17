@@ -1,0 +1,297 @@
+{
+  "value": [
+    {
+      "id": "user-001",
+      "displayName": "Aisha Rahman",
+      "userPrincipalName": "aisha.rahman@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-002",
+      "displayName": "Ben Osei",
+      "userPrincipalName": "ben.osei@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-003",
+      "displayName": "Clara Novak",
+      "userPrincipalName": "clara.novak@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-004",
+      "displayName": "David Lindqvist",
+      "userPrincipalName": "david.lindqvist@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-005",
+      "displayName": "Elena Petrova",
+      "userPrincipalName": "elena.petrova@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-006",
+      "displayName": "Felix Wagner",
+      "userPrincipalName": "felix.wagner@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-007",
+      "displayName": "Grace Mbeki",
+      "userPrincipalName": "grace.mbeki@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-008",
+      "displayName": "Henrik S\u00f8rensen",
+      "userPrincipalName": "henrik.sorensen@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-009",
+      "displayName": "Ines Duarte",
+      "userPrincipalName": "ines.duarte@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-010",
+      "displayName": "Jonas Weber",
+      "userPrincipalName": "jonas.weber@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-011",
+      "displayName": "Priya Nair (Admin)",
+      "userPrincipalName": "priya.nair.admin@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-012",
+      "displayName": "External Auditor - Tom Becker",
+      "userPrincipalName": "tom.becker@partner.example.invalid",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-013",
+      "displayName": "Marco Rossi",
+      "userPrincipalName": "marco.rossi@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-06-15T10:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-06-15T10:00:00Z"
+      }
+    },
+    {
+      "id": "user-014",
+      "displayName": "Sofia Almeida",
+      "userPrincipalName": "sofia.almeida@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-08-20T10:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-08-20T10:00:00Z"
+      }
+    },
+    {
+      "id": "user-015",
+      "displayName": "New Joiner - Karl Braun",
+      "userPrincipalName": "karl.braun@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-03-10T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": null,
+        "lastNonInteractiveSignInDateTime": null
+      }
+    },
+    {
+      "id": "user-016",
+      "displayName": "New Joiner - Lena Fischer",
+      "userPrincipalName": "lena.fischer@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-04-02T09:00:00Z"
+    },
+    {
+      "id": "user-017",
+      "displayName": "Provisioned - Omar Haddad",
+      "userPrincipalName": "omar.haddad@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-05-01T09:00:00Z",
+      "signInActivity": null
+    },
+    {
+      "id": "user-018",
+      "displayName": "Guest Admin - Vera Kozlova",
+      "userPrincipalName": "vera.kozlova@vendor.example.invalid",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-019",
+      "displayName": "Admin - Nils Berg",
+      "userPrincipalName": "nils.berg.admin@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-020",
+      "displayName": "Admin - Petra Lang",
+      "userPrincipalName": "petra.lang.admin@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-05-10T08:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-05-10T08:00:00Z"
+      }
+    },
+    {
+      "id": "user-021",
+      "displayName": "Heidi Braun",
+      "userPrincipalName": "heidi.braun@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-022",
+      "displayName": "Former Admin - Uwe Schmitt",
+      "userPrincipalName": "uwe.schmitt@example.invalid",
+      "userType": "Member",
+      "accountEnabled": false,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    },
+    {
+      "id": "user-023",
+      "displayName": "Leaver - Anna Kr\u00fcger",
+      "userPrincipalName": "anna.kruger@example.invalid",
+      "userType": "Member",
+      "accountEnabled": false,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-15T08:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-15T08:00:00Z"
+      }
+    },
+    {
+      "id": "user-024",
+      "displayName": "Guest - Rita Mendes",
+      "userPrincipalName": "rita.mendes@partner.example.invalid",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-07-01T08:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-07-01T08:00:00Z"
+      }
+    },
+    {
+      "id": "user-025",
+      "displayName": "Admin - Sara Lind",
+      "userPrincipalName": "sara.lind.admin@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-01T09:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T09:15:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T09:15:00Z"
+      }
+    }
+  ]
+}

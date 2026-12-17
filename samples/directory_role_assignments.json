@@ -1,0 +1,64 @@
+{
+  "value": [
+    {
+      "id": "assign-001",
+      "principalId": "user-011",
+      "roleDefinitionId": "role-ga",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-ga",
+        "displayName": "Global Administrator"
+      }
+    },
+    {
+      "id": "assign-002",
+      "principalId": "user-018",
+      "roleDefinitionId": "role-ga",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-ga",
+        "displayName": "Global Administrator"
+      }
+    },
+    {
+      "id": "assign-003",
+      "principalId": "user-019",
+      "roleDefinitionId": "role-useradmin",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-useradmin",
+        "displayName": "User Administrator"
+      }
+    },
+    {
+      "id": "assign-004",
+      "principalId": "user-020",
+      "roleDefinitionId": "role-secadmin",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-secadmin",
+        "displayName": "Security Administrator"
+      }
+    },
+    {
+      "id": "assign-005",
+      "principalId": "user-022",
+      "roleDefinitionId": "role-useradmin",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-useradmin",
+        "displayName": "User Administrator"
+      }
+    },
+    {
+      "id": "assign-006",
+      "principalId": "user-025",
+      "roleDefinitionId": "role-helpdesk",
+      "directoryScopeId": "/",
+      "roleDefinition": {
+        "id": "role-helpdesk",
+        "displayName": "Helpdesk Administrator"
+      }
+    }
+  ]
+}
